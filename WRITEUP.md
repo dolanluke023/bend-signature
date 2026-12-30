@@ -161,4 +161,4 @@ STRAIN (Nguyen et al., 2024) measures how fast a rusher closes on the quarterbac
 
 ## Code
 
-Public Kaggle notebook (link) and GitHub repository (link).
+Public Kaggle notebook (link) and [GitHub repository](https://github.com/dolanluke023/bend-signature).
