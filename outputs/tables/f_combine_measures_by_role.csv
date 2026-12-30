@@ -1,0 +1,22 @@
+role,metric,label,n,rho
+Edge,bend_signature,Bend Signature (Burst + Hoop),30,0.34949944382647385
+Edge,hoop_g,Hoop Bend G (tracking),30,0.17285873192436038
+Edge,drill_burst,Drill Burst (tracking),30,0.2978865406006674
+Edge,ngs_athleticism_score,NGS Athleticism Score,30,0.37338461233889875
+Edge,forty,40-yard dash,21,0.45001821387233876
+Edge,ten_yd_split,10-yard split,21,0.5241333557563104
+Edge,broad_jump,Broad jump,26,0.3405638042551667
+Edge,vertical,Vertical jump,26,0.18998718748875906
+Edge,combine_weight,Weight,30,-0.042117050465734884
+Edge,arm_length,Arm length,30,-0.18537271681595094
+Interior,bend_signature,Bend Signature (Burst + Hoop),29,0.5128078817733989
+Interior,hoop_g,Hoop Bend G (tracking),29,0.5285714285714285
+Interior,drill_burst,Drill Burst (tracking),29,0.2945812807881773
+Interior,ngs_athleticism_score,NGS Athleticism Score,29,0.3309088462952626
+Interior,forty,40-yard dash,25,0.4856437969286959
+Interior,ten_yd_split,10-yard split,25,0.27861323393789844
+Interior,broad_jump,Broad jump,27,0.4268725848096749
+Interior,vertical,Vertical jump,29,0.20790186831941831
+Interior,three_cone,3-cone,13,0.46492478645921637
+Interior,combine_weight,Weight,29,-0.28638329527204676
+Interior,arm_length,Arm length,29,-0.42301660907437083

@@ -1,0 +1,7 @@
+rounds,bs_half,players,hit_rate
+Rounds 1-2,High Bend Signature,9,0.8888888888888888
+Rounds 1-2,Low Bend Signature,12,0.5
+Rounds 3-4,High Bend Signature,9,0.7777777777777778
+Rounds 3-4,Low Bend Signature,11,0.2727272727272727
+Round 5+ / UDFA,High Bend Signature,11,0.36363636363636365
+Round 5+ / UDFA,Low Bend Signature,7,0.42857142857142855

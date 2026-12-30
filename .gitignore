@@ -1,0 +1,9 @@
+data/*
+!data/external/
+__pycache__/
+*.pyc
+outputs/tables/*.parquet
+SUBMIT.md
+outputs/tables/combine_players.csv
+outputs/tables/c_players.csv
+outputs/tables/e_players_2021.csv

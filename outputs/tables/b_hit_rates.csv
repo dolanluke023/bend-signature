@@ -1,0 +1,10 @@
+board,top_k,hits,hit_rate,median_pick
+NFL board (draft order),10,9,0.9,20.0
+GM board (draft + Bend Signature),10,9,0.9,28.0
+Bend Signature only,10,7,0.7,102.0
+NFL board (draft order),15,10,0.6666666666666666,35.0
+GM board (draft + Bend Signature),15,14,0.9333333333333333,39.0
+Bend Signature only,15,11,0.7333333333333333,123.0
+NFL board (draft order),20,13,0.65,39.5
+GM board (draft + Bend Signature),20,15,0.75,47.5
+Bend Signature only,20,15,0.75,124.5
