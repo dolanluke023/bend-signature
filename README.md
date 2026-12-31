@@ -1,4 +1,4 @@
-# Pressure Makes Diamonds: Predicting NFL Pressure with Bend Signature (NFL Big Data Bowl 2027)
+# The Best Pressure Comes With Bend: A New Way to Scout Pass Rushers (NFL Big Data Bowl 2027)
 
 Measuring **how defensive linemen turn under speed**, using one definition for both the NFL Combine (Zebra, 10 Hz)
 and NFL games (Next Gen Stats, 10 Hz). Players with an elite Bend Signature (top third of their position)

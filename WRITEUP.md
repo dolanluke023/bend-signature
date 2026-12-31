@@ -1,4 +1,4 @@
-# Pressure Makes Diamonds: Predicting NFL Pressure with Bend Signature
+# The Best Pressure Comes With Bend: A New Way to Scout Pass Rushers
 
 *Luke Dolan and Matt Scandone*
 
