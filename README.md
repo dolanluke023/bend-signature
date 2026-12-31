@@ -1,11 +1,11 @@
-# Pressure Makes Diamonds: Predicting NFL Pressure with the Bend Signature (NFL Big Data Bowl 2027)
+# Pressure Makes Diamonds: Predicting NFL Pressure with Bend Signature (NFL Big Data Bowl 2027)
 
 Measuring **how defensive linemen turn under speed**, using one definition for both the NFL Combine (Zebra, 10 Hz)
 and NFL games (Next Gen Stats, 10 Hz). Players with an elite Bend Signature (top third of their position)
 at the NFL Combine create more NFL pressure, against good, average and bad offensive lines.
 
 * **Write-up:** [`WRITEUP.md`](WRITEUP.md) (Kaggle submission text, 9 figures, under the 10 limit)
-* **Kaggle notebook:** [`notebooks/bend_index_kaggle.ipynb`](notebooks/bend_index_kaggle.ipynb)
+* **Kaggle notebook:** [public version on Kaggle](https://www.kaggle.com/code/lukedolan23/pressure-makes-diamonds-bend-signature) (source: [`notebooks/bend_index_kaggle.ipynb`](notebooks/bend_index_kaggle.ipynb))
 
 ## Metrics
 | Metric | Source | Definition |

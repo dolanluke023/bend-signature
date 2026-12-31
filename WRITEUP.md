@@ -1,8 +1,8 @@
-# Pressure Makes Diamonds: Predicting NFL Pressure with the Bend Signature
+# Pressure Makes Diamonds: Predicting NFL Pressure with Bend Signature
 
 *Luke Dolan and Matt Scandone*
 
-**THE PURPOSE: finding the defensive linemen who will generate the most NFL pressure by evaluating their NFL Combine movements.**
+**THE PURPOSE: finding the defensive linemen who will generate the most NFL pressure by evaluating their NFL Combine Bend Signature.**
 
 **Are we viewing the NFL Combine correctly?** Every year, more than 300 players are judged on the same stage over four days of workouts. Teams watch how they move and try to tell who will bring success. But how do we truly find the cream of the crop? **How should a team use the NFL Combine so it has the biggest impact on finding the best players?**
 
@@ -139,7 +139,7 @@ STRAIN (Nguyen et al., 2024) measures how fast a rusher closes on the quarterbac
 
 ## Future analysis
 
-**The best overall linemen.** Join this project with a run-game evaluation.
+**The best overall defensive linemen.** Join this project with a run-game evaluation.
 
 **Can bend be developed?** After year one, in-game Bend Signature rose for 7 of 15 edge rushers. Run the Hoop could train and track it without a live rep.
 
@@ -149,7 +149,7 @@ STRAIN (Nguyen et al., 2024) measures how fast a rusher closes on the quarterbac
 
 * **Small NFL Combine sample:** 59 linemen, most with one Run the Hoop rep, all with 100+ NFL rushes.
 * **Evidence, not proof:** a weak block can allow both the bend and the pressure.
-* **Our choices:** half a second, 2 seconds, the top third. Line quality is a team's season number.
+* **Our choices:** half a second, 2 seconds, the top third. Line quality is a team's season ranking.
 * **Interior, season to season:** last season's pressure rate is the better guide to next season's.
 * **2021 is games only:** weeks 1–8, PFF pressures, no NFL Combine tracking.
 
@@ -161,4 +161,4 @@ STRAIN (Nguyen et al., 2024) measures how fast a rusher closes on the quarterbac
 
 ## Code
 
-Public Kaggle notebook (link) and [GitHub repository](https://github.com/dolanluke023/bend-signature).
+[Public Kaggle notebook](https://www.kaggle.com/code/lukedolan23/pressure-makes-diamonds-bend-signature) and [GitHub repository](https://github.com/dolanluke023/bend-signature).
